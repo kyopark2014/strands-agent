@@ -24,8 +24,9 @@ uv
 kaleido 
 diagrams 
 reportlab
-strands-agents[openai]>=1.44.0
-strands-agents-tools>=0.8.1
+strands-agents[openai]>=1.68.0
+# Cap <0.9: swarm/workflow examples still import strands_tools; builtins are local.
+strands-agents-tools>=0.8.1,<0.9.0
 pyyaml
 streamlit-paste-button
 Pillow

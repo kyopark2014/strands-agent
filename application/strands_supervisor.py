@@ -15,7 +15,7 @@ import mcp_config
 from strands import Agent, tool
 from strands.tools.mcp import MCPClient
 from mcp import stdio_client, StdioServerParameters
-from strands_tools import file_write
+from tools import file_write
 
 logging.basicConfig(
     level=logging.INFO,  
