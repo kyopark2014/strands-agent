@@ -714,7 +714,7 @@ async def _streamable_http_with_auth(
     *,
     terminate_on_close: bool = True,
 ):
-    """Streamable HTTP MCP with SigV4 auth (e.g. gateway-websearch)."""
+    """Streamable HTTP MCP with SigV4 auth (e.g. managed-agent)."""
     client = create_mcp_http_client(auth=auth)
     async with client:
         async with streamable_http_client(
